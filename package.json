@@ -1,0 +1,13 @@
+{
+  "name": "amani-motospares",
+  "version": "2.0.0",
+  "description": "Amani MotoSpares Unified POS, Wholesale & Inventory Management Platform (Supabase PostgreSQL)",
+  "type": "module",
+  "scripts": {
+    "start": "node server/server.mjs",
+    "test": "node tests/integration.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amani MotoSpares · Unified Operations Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script defer src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <!-- Authentication Shell -->
+  <div id="auth-shell" class="auth-shell hidden">
+    <div class="auth-card">
+      <div class="auth-brand-panel">
+        <div class="auth-brand-top">
+          <div class="auth-logo-mark" aria-hidden="true">
+            <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+              <rect width="36" height="36" rx="8" fill="#C59B27" fill-opacity="0.16" stroke="#C59B27" stroke-width="1.5"/>
+              <path d="M9 22.5C9 19.4624 11.4624 17 14.5 17H21.5C24.5376 17 27 19.4624 27 22.5" stroke="#F8F9F7" stroke-width="1.8" stroke-linecap="round"/>
+              <circle cx="12" cy="23.5" r="3.2" stroke="#C59B27" stroke-width="1.8"/>
+              <circle cx="24" cy="23.5" r="3.2" stroke="#C59B27" stroke-width="1.8"/>
+              <path d="M16 17L19 12.5H23" stroke="#F8F9F7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div>
+            <div class="auth-brand-title">Amani MotoSpares</div>
+            <div class="auth-brand-sub">Unified Retail, Wholesale &amp; Inventory</div>
+          </div>
+        </div>
+        <div class="auth-brand-copy">
+          <h1>Precision operations for spare parts retail &amp; distribution.</h1>
+          <p>Sign in with your staff credentials to access your role workspace, live stock balances, and internal team messaging.</p>
+        </div>
+        <div class="auth-brand-foot">
+          <span class="auth-security-badge"><i data-lucide="shield-check"></i> Role-Protected Workspace</span>
+        </div>
+      </div>
+      <div class="auth-form-panel" id="auth-form-panel">
+        <div class="loading-state">Checking session...</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Application Shell -->
+  <div id="app" class="app-shell hidden">
+    <aside id="sidebar" class="sidebar" aria-label="Primary Navigation">
+      <div class="sidebar-header">
+        <div class="brand">
+          <div class="brand-icon">
+            <svg width="20" height="20" viewBox="0 0 36 36" fill="none">
+              <circle cx="12" cy="23.5" r="4" stroke="currentColor" stroke-width="2.4"/>
+              <circle cx="24" cy="23.5" r="4" stroke="currentColor" stroke-width="2.4"/>
+              <path d="M10 17H22L25 12" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="brand-text">
+            <span class="brand-name">Amani MotoSpares</span>
+            <span class="brand-sub">Unified Operations</span>
+          </div>
+        </div>
+        <button id="sidebar-collapse-btn" class="icon-btn sidebar-toggle" title="Collapse sidebar" aria-label="Collapse sidebar">
+          <i data-lucide="panel-left-close"></i>
+        </button>
+      </div>
+      <nav id="sidebar-nav" class="sidebar-nav"></nav>
+      <div class="sidebar-footer">
+        <div class="user-card" id="sidebar-user-card"></div>
+      </div>
+    </aside>
+
+    <div id="sidebar-backdrop" class="sidebar-backdrop"></div>
+
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Open menu">
+            <i data-lucide="menu"></i>
+          </button>
+          <div>
+            <div id="page-eyebrow" class="eyebrow">OVERVIEW</div>
+            <h1 id="page-title" class="page-title">Dashboard</h1>
+          </div>
+        </div>
+        <div class="topbar-actions" id="topbar-actions"></div>
+      </header>
+
+      <div id="toast-banner" class="toast-banner hidden" role="status" aria-live="polite"></div>
+
+      <main id="page-content" class="page-content">
+        <div class="loading-state">Loading Amani MotoSpares...</div>
+      </main>
+    </div>
+  </div>
+
+  <div id="modal-root"></div>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
